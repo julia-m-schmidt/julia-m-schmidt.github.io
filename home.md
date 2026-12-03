@@ -7,35 +7,24 @@ description: "Julia M. Schmidt is a PhD candidate in Economics at Université Pa
 
 I am a PhD Candidate in Economics at [Université Paris Dauphine – PSL](https://dauphine.psl.eu/). My research examines how **artificial intelligence, data, and compute** reshape firm productivity, firm dynamics, and emissions. I combine quantitative macroeconomic models with firm-level data and computational methods. I am supervised by [Prof. Lise Patureau](https://sites.google.com/view/lisepatureau/home?authuser=0).
 
----
+<div style="border-left: 2px solid #8c9da6; padding-left: 1.2rem; margin: 1.8rem 0;" markdown="1">
 
-## Featured Research
+<p style="font-size: 0.8em; letter-spacing: 0.08em; text-transform: uppercase; color: #777; margin-bottom: 0.5rem;">Current research</p>
 
-<article class="paper-entry" markdown="1">
+**The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy**
 
-### The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy
+How does AI adoption affect emissions and optimal carbon pricing? I study how market power and data externalities in AI production reshape optimal climate policy.
 
-<p class="paper-authors">Solo-authored · 2026</p>
+<p style="font-size: 0.9em;"><em>Best Poster Award, Dauphine Digital Days 2026 (Social Sciences).</em></p>
 
 <div class="paper-links">
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780478" target="_blank" rel="noopener">SSRN</a>
   <a href="/assets/docs/AI_Climate_031226_Schmidt_J.pdf" target="_blank" rel="noopener">Draft</a>
   <a href="/assets/docs/P2_AI_Climate_SchmidtJ.pdf" target="_blank" rel="noopener">Slides</a>
+  <a href="/research/">More research</a>
 </div>
 
-<p class="paper-summary">How does AI adoption affect emissions and optimal carbon pricing? I develop a quantitative macroeconomic framework showing how market power and data externalities in AI production fundamentally reshape optimal climate policy.</p>
-
-<p class="paper-award"><strong>Best Poster Award</strong> (Social Sciences), Dauphine Digital Days 2026, Université Paris Dauphine–PSL.</p>
-
-<p class="paper-summary"><strong>Presented at:</strong> European Central Bank, WCERE, UPF-CREI; forthcoming presentation at Banque de France.</p>
-
-[More on my research](/research/)
-
-</article>
-
----
-
-## Background
+</div>
 
 From October to December 2025, I was a visiting researcher at Universitat Pompeu Fabra, Barcelona, Spain, hosted by [Prof. Isaac Baley](https://www.isaacbaley.com/).
 
