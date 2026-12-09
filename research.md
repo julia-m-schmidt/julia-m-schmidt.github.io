@@ -11,13 +11,14 @@ description: "Research by Julia M. Schmidt on artificial intelligence, data asse
 
 ### The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy
 
-<p class="paper-authors">Solo-authored</p>
+<p class="paper-authors">Solo-authored · December 2026 · arXiv:2612.13560</p>
 
 <p class="paper-award"><strong>Best Poster Award</strong> (Social Sciences), Dauphine Digital Days 2026, Université Paris Dauphine–PSL.</p>
 
 <div class="paper-links">
+  <a href="https://arxiv.org/abs/2612.13560" target="_blank" rel="noopener">arXiv</a>
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780478" target="_blank" rel="noopener">SSRN</a>
-  <a href="/assets/docs/AI_Climate_031226_Schmidt_J.pdf" target="_blank" rel="noopener">Draft</a>
+  <a href="/assets/docs/AI_Climate_031226_Schmidt_J.pdf" target="_blank" rel="noopener">Working Paper</a>
   <a href="/assets/docs/P2_AI_Climate_SchmidtJ.pdf" target="_blank" rel="noopener">Slides</a>
 </div>
 
@@ -27,7 +28,7 @@ description: "Research by Julia M. Schmidt on artificial intelligence, data asse
 
 **Presented at**
 
-- [Green Finance Research Advances Conference 2026](https://www.banque-france.fr/en/events/green-finance-research-advances-2026), Banque de France, Paris, 8 December 2026 (forthcoming).
+- [Green Finance Research Advances Conference 2026](https://www.banque-france.fr/en/events/green-finance-research-advances-2026), Banque de France, Paris, 8 December 2026.
 - [Central Banking Economic Modelling Frontiers: Trends, Cycles and Structural Shifts](https://www.ecb.europa.eu/press/conferences/html/20261201_cb_econ_model_frontiers.en.html), European Central Bank, Frankfurt, 2 December 2026.
 - [7th World Congress of Environmental and Resource Economists (WCERE 2026)](https://wcere2026.org/index.php/programme/), Lisbon, 29 June–3 July 2026.
 - Dauphine LEDa PhD Workshop, 18 May 2026.
