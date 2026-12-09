@@ -15,11 +15,15 @@ I am a PhD Candidate in Economics at [Université Paris Dauphine – PSL](https:
 
 How does AI adoption affect emissions and optimal carbon pricing? I study how market power and data externalities in AI production reshape optimal climate policy.
 
-<p style="font-size: 0.9em;"><em>Best Poster Award, Dauphine Digital Days 2026 (Social Sciences).</em></p>
+<p style="font-size: 0.9em;">
+  <em>Best Poster Award, Dauphine Digital Days 2026 (Social Sciences).</em><br>
+  arXiv:2612.13560 · December 2026
+</p>
 
 <div class="paper-links">
+  <a href="https://arxiv.org/abs/2612.13560" target="_blank" rel="noopener">arXiv</a>
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780478" target="_blank" rel="noopener">SSRN</a>
-  <a href="/assets/docs/AI_Climate_031226_Schmidt_J.pdf" target="_blank" rel="noopener">Draft</a>
+  <a href="/assets/docs/AI_Climate_031226_Schmidt_J.pdf" target="_blank" rel="noopener">Working Paper</a>
   <a href="/assets/docs/P2_AI_Climate_SchmidtJ.pdf" target="_blank" rel="noopener">Slides</a>
   <a href="/research/">More research</a>
 </div>
