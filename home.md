@@ -28,7 +28,7 @@ How does AI adoption affect emissions and optimal carbon pricing? I study how ma
   <a href="/research/">More research</a>
 </div>
 
-
+</div>
 Before starting my PhD, I was an Economist and Data Scientist at the [OECD](https://www.oecd.org/en.html), working in the Science, Technology and Innovation Directorate and the Statistics and Data Directorate. My work covered digital skills, data-intensive firms, and machine-learning approaches to nowcasting trade and productivity. I also led the development of the OECD AI Index.
 
 <div class="service-note" markdown="1">
